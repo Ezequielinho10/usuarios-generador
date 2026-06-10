@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+#cajita {
+    
+    width: 100%;
+    max-width: 350px;
+}
+.tarjeta-usuario {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.usuario-foto {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #4a90e2;
+}
+.usuario-nombre {
+    font-size: 1.5em;
+    margin: 10px 0;
+    color: #333;
+}
+.usuario-correo {
+    font-size: 0.95em;
+    color: #666;
+    margin: 5px 0;
+}
+.boton-actualizar {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+.boton-actualizar:hover {
+    background-color: #357abd;
+}
